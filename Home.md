@@ -1,1 +1,42 @@
-Welcome to the turbomost wiki!
+# turbomost
+
+**turbomost is a terminal client for Mattermost.** It shows the channels of
+several servers in one tree, with messages, threads, files and images, and
+sends desktop notifications for new messages. It runs full screen in a
+terminal and works like [mcommander](https://github.com/blue-panels/mcommander)
+and [bluerig](https://github.com/blue-panels/bluerig), on whose widgets it is
+built: F1 is help, F2 the menu, F10 quits.
+
+![turbomost: two servers in one tree, a thread, search with a typo, the files of a channel and the notifications](https://raw.githubusercontent.com/wiki/blue-panels/turbomost/assets/overview.gif)
+
+## What it does
+
+| | |
+|---|---|
+| **[Signing in](Signing-in)** | A token from the browser, a password, or single sign-on; more servers added at any time. |
+| **[Reading and writing](Reading-and-writing)** | The channel tree with unread counts and pinned channels, Markdown, threads beside the channel, editing and deleting, emoji, a compose preview. |
+| **[Search](Search)** | Live search in the channel as you type, and search across all channels and servers; both tolerate typos. |
+| **[Files and images](Files-and-images)** | Files sent from the clipboard or a file picker, a tab with the files of a channel, images shown in the terminal. |
+| **[Channels](Channels)** | Join, create and leave channels, write to anyone; the channel list follows the server. |
+| **[Notifications](Notifications)** | A rule and a sound for each conversation, the message text, click-to-open, an icon in the panel. |
+| **[Skins and keys](Skins-and-keys)** | 51 skins, and every key in `keymap.ini`. |
+| **[Settings and files](Settings-and-files)** | What is kept where, and the environment variables. |
+
+## Getting it
+
+Packages for Debian, Ubuntu, Fedora and Arch Linux come with every
+[release](https://github.com/blue-panels/turbomost/releases), and Nix runs it
+from the repository:
+
+```sh
+sudo apt install ./turbomost_*.deb               # Debian, Ubuntu
+sudo dnf install ./turbomost-*.rpm               # Fedora
+nix run github:blue-panels/turbomost             # Nix
+```
+
+[Installing](Installing) has the rest and the build from source.
+
+## Help inside the program
+
+**F1** lists the keys, **F2** opens the menu with every command and its key,
+and `man turbomost` is the manual page.
