@@ -6,7 +6,7 @@ messages.
 
 ## The table
 
-Channel > Notifications... (also in the View menu) shows, in one place, what
+Channel > Notifications..., also in the `[i]` menu of a channel, shows, in one place, what
 notifies:
 
 ```

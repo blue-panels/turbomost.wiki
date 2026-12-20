@@ -42,7 +42,8 @@ libcurl is loaded at run time: the packages depend on it.
 turbomost is built with meson 0.61 or newer and ninja. It needs a C compiler,
 pkg-config, GLib and GIO 2.58 or newer, json-glib, S-Lang or ncurses, and
 libcurl 7.68 or newer at run time. gettext, gpm and the X11 headers are
-optional; Python 3 with pyte runs the tests that drive the program in a
+optional, and so is Lua 5.4 or 5.5, which draws Markdown with lua-markdown of
+mcommander; Python 3 with pyte runs the tests that drive the program in a
 terminal.
 
 ```sh

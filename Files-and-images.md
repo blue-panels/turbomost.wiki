@@ -8,7 +8,8 @@ chooser. The files wait on the frame of the composer until Enter sends them with
 the message, or Esc removes them.
 
 Images in the clipboard are read with `xclip` under X and `wl-paste` under
-Wayland.
+Wayland. A pasted image is shown for a moment over the bottom right of the
+messages, so you can see what you are about to send.
 
 ## Receiving
 
@@ -19,6 +20,12 @@ message, opens a file:
   says it is;
 - any other file is offered to be saved in your Downloads folder, because files
   come from other people.
+
+Message > View file (F3 on the Files tab) shows an attachment inside the
+terminal, in the viewer of mcommander: text, JSON, PDF, archives and the rest
+that mcommander views, with `less` for text when mcommander is not installed.
+`viewer` in the [settings](Settings-and-files) names another program, such as
+`mcommander -v`.
 
 Files you open are kept in `~/.cache/turbomost/files` for a week.
 

@@ -13,6 +13,9 @@ starts the search; the results are listed with the newest first, and Enter on
 one opens its channel at that message. A message that is not loaded opens in its
 thread.
 
+To list the messages that mention you, see [Recent
+mentions](Threads-and-mentions#recent-mentions).
+
 ## Typos
 
 Both searches forgive typos: `migrte` finds `migrate`. A word of the query

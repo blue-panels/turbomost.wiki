@@ -2,13 +2,16 @@
 
 ## Skins
 
-View > Skin... lists the 51 skins and shows each as the cursor moves to it;
+Options > Skin... lists the 51 skins and shows each as the cursor moves to it;
 Enter keeps one, Esc goes back. The choice is saved as `skin` in the
 [settings](Settings-and-files); `TURBOMOST_SKIN` overrides it for one run.
 
 The skins are those of mcommander, with colors of their own for the chat: the
-names, the times, the quotes, the code and the composer. A skin is a text file,
-and `/usr/share/turbomost/skins/README.txt` describes the format.
+names, the times, the quotes, the code, the composer and the stripes of the
+thread list (`threadline1`, `threadline2`). The marks of the chat are skin keys
+too: `chat-info-char` for `[i]`, `chat-pinned-char` and `chat-saved-char` for
+pinned and saved messages. A skin is a text file, and
+`/usr/share/turbomost/skins/README.txt` describes the format.
 
 ## Keys
 
@@ -36,13 +39,23 @@ Commands of `[chat]`:
 | Search, SearchAll | F7, Shift-F7 |
 | Copy, Cut, Delete | Ctrl-Insert and Ctrl-C, Shift-Delete and Ctrl-X, F8 and Delete |
 | NewLine | Alt-Enter, Shift-Enter |
-| NextUnread, PinChannel | Alt-N, Alt-P |
+| NextUnread, NewMessages | Alt-N, Alt-U |
+| PinChannel, Members, Threads | Alt-P, Alt-M, Alt-T |
+| React | Alt-R |
+| HistoryBack, HistoryForward | Alt-Left, Alt-Right |
 | PasteAny, Attach, OpenFile, Files | Ctrl-V, Alt-A, Alt-O, Alt-F |
 | Cancel, Enter, Tab | Esc, Enter, Tab |
 
 These have no key by default and can be given one: Skin, ConnectionLog,
 NotifyRules, SignIn, RemoveServer, JoinChannel, NewChannel, DirectMessage,
-LeaveChannel.
+LeaveChannel, FollowThread, MarkUnread, ViewFile, MyStatus, ScheduleMessage,
+Scheduled, Mentions, CopyLink, CopyThreadLink, CopyChannelLink, ChannelInfo,
+EditHeader, ShowHeader, PinMessage, SaveMessage, PinnedMessages, SavedMessages.
+
+## Keys the terminal sends
+
+If a key does nothing, Options > Learn keys asks you to press it and keeps what
+your terminal sends, in `~/.config/turbomost/term/` in a file for each `$TERM`.
 
 ## Copy and paste
 
